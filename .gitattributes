@@ -1,0 +1,17 @@
+* text=auto
+
+# Scripts must stay LF so they run on Linux
+*.sh text eol=lf
+mvnw text eol=lf
+Dockerfile text eol=lf
+
+# Windows scripts stay CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binary files, never touch
+*.png binary
+*.jpg binary
+*.jar binary
+*.zip binary
+*.woff2 binary
